@@ -8,3 +8,6 @@
  > My reactor colled down
  - Do you have enough capacity to store all the output?
  - Do you use energy-transportation that supports this much rf? Cryo-Stabilized Fluxduct is great for so much rf!
+
+
+ If you used all off the fixes above and it still doesn't work, please open an issue with your problem.
