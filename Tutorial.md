@@ -2,11 +2,19 @@
 
  - Step 1: Input the amount of you fuel you want to simulate the reactor with. 
 
+![Example with 2 Blocks and 4 Ingots](https://github.com/Deans-Acc/Draconic-Evolution-Reactor-Simulator/blob/master/pictures/Fuel.PNG)
+
  - Step 2: Input the amount of rf you want to pull from the reactor every tick from the beginning.
 
+![Example with 110.000 rf output every tick](https://github.com/Deans-Acc/Draconic-Evolution-Reactor-Simulator/blob/master/pictures/output.PNG)
+
  - Step 3: Input the amount of rf you want to insert into the reactor every tick.
+
+![Example with 100.000 rf input every tick](https://github.com/Deans-Acc/Draconic-Evolution-Reactor-Simulator/blob/master/pictures/input.PNG)
  
  - Step 4: Wait for the simulation to end or change values when the shield stabilisied.
+
+![Example of how the numbers could look ](https://github.com/Deans-Acc/Draconic-Evolution-Reactor-Simulator/blob/master/pictures/values.PNG)
 
 Now we will look at each value:
  Temperatur = How hot the reactor is, higher = more energy generation. For best results keept at 8000.
